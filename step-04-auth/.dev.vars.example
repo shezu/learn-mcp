@@ -1,0 +1,6 @@
+# Copy to .dev.vars (git-ignored) and fill in. Never commit the real values.
+# Any long random text, for example from: openssl rand -base64 32
+BETTER_AUTH_SECRET=replace-me
+# From the Google Cloud console, under Clients.
+GOOGLE_CLIENT_ID=replace-me
+GOOGLE_CLIENT_SECRET=replace-me
